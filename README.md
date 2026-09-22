@@ -16,6 +16,8 @@ The only agent-facing asset in this repository is a helper skill for writing new
 
 | Document | Domain | Main Use |
 | -------- | ------ | -------- |
+| [Authenticated App Router Link Prefetch Best Practices](frontend/authenticated-app-router-link-prefetch-best-practices.md) | Frontend | Viewport RSC prefetch vs authenticated dashboards; one link wrapper; how to measure in production |
+| [Request-Path Config Cache Best Practices](backend/request-path-config-cache-best-practices.md) | Backend | Short TTL process cache for rarely changing flags in middleware; do not skip session checks |
 | [Horizontal Scaling and Load Balancing Best Practices](architecture/horizontal-scaling-and-load-balancing-best-practices.md) | Architecture | Vertical vs horizontal scaling, load balancers, L4/L7 trade-offs, algorithms, and operational validation |
 | [Server-Sent Events Best Practices](backend/server-sent-events-best-practices.md) | Backend | SSE, EventSource, real-time updates, Redis Pub/Sub fanout, connection management, and WebSocket trade-offs |
 | [Authentication System Design Best Practices](security/authentication-system-design-best-practices.md) | Security | Build-vs-buy auth decisions, password storage, sessions, cookies, recovery, MFA, abuse protection, and operational controls |
