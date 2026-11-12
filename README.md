@@ -24,6 +24,13 @@ The only agent-facing asset in this repository is a helper skill for writing new
 | [Database Sharding Best Practices](database/database-sharding-best-practices.md) | Database | Horizontal database scaling, shard keys, routing, rebalancing, distributed queries, and sharding trade-offs |
 | [PostgreSQL Text Search Best Practices](database/postgresql-text-search-best-practices.md) | Database | Full Text Search, `pg_trgm`, GIN indexes, ranking, performance, and search safety |
 | [Supabase Row Level Security Best Practices](database/supabase-row-level-security-best-practices.md) | Database | RLS policies, Supabase Auth roles, `USING` vs `WITH CHECK`, multi-tenant authorization, functions, views, storage, and performance |
+| [Supabase JWT Signing Keys and Local Session Verification](security/supabase-jwt-signing-keys-and-local-session-verification.md) | Security | Verify tokens locally with `getClaims()`, check the real signing algorithm in logs, rotate to an asymmetric key safely, and keep a strict path for sensitive actions |
+| [Round-Trip Budget for Cross-Region Request Paths](backend/round-trip-budget-for-cross-region-request-paths.md) | Backend | Count sequential round trips per page and action, share request-scoped reads, parallelize, and let RLS be the write-path authority |
+| [Resilient Autosave Queue for Long Forms](frontend/resilient-autosave-queue-for-long-forms.md) | Frontend | Idle-based saves, one request in flight, batching, offline pause, backoff, flush on leave, and local backup |
+| [Optimistic Concurrency for Autosaved Records](backend/optimistic-concurrency-for-autosaved-records.md) | Backend | Version-checked batch writes, per-item conflicts, equal-value retries, and user-chosen resolution |
+| [Client-Side Step Navigation in Server-Rendered Routes](frontend/client-side-step-navigation-in-server-rendered-routes.md) | Frontend | Switch wizard steps in the browser when the catalog is already on the page, keep the URL in sync, and use the server only for real stage changes |
+| [Measuring Request Cost From Backend Logs](devops/measuring-request-cost-from-backend-logs.md) | DevOps | Per-user call grouping, baselines, algorithm and identity-call share, runaway-writer detection, and a cheap server alarm |
+| [Verifying Authenticated Flows in a Real Browser Against a Local Stack](testing/verifying-authenticated-flows-in-a-real-browser-against-a-local-stack.md) | Testing | OTP login via a local mail catcher, fetch counting, simulating a second device, offline, and reload-restore |
 
 ## Principles
 
