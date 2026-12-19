@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "assistantName": "Assistente",
+    "locale": "pt-BR"
+  },
+  "suggestions": [
+    "Como este assistente funciona?",
+    "O que vocês fazem?",
+    "Quero falar com alguém"
+  ],
+  "demoReplies": {
+    "default": "Esta é uma resposta de demonstração do template. Troque o transport por sua API real quando estiver pronto.",
+    "keywords": [
+      {
+        "match": ["contato", "falar", "alguém"],
+        "text": "No projeto real, aqui você ligaria um CTA (formulário, e-mail ou agenda). O shell só reserva o espaço na conversa."
+      },
+      {
+        "match": ["funciona", "como"],
+        "text": "O template traz barra fixa, janela de chat responsiva e modo demo via este JSON. A lógica de negócio fica no adapter e na rota API."
+      }
+    ]
+  },
+  "contextPreview": {
+    "cards": [
+      {
+        "id": "exemplo.situacao",
+        "titulo": "Cartão de exemplo",
+        "snippet": "Trecho curto como se viesse de uma base de conhecimento — só para documentar o formato, não usado pela UI por padrão."
+      }
+    ]
+  }
+}

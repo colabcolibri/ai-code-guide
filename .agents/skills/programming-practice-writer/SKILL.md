@@ -17,12 +17,12 @@ The skill defines the writing taxonomy for source documents. It must not depend 
 2. Remove incidental project context: company names, private paths, repository names, internal apps, migration IDs, tickets, PR numbers, and proprietary helper names.
 3. Preserve the technical lesson: decision criteria, implementation pattern, validation method, anti-patterns, edge cases, and trade-offs.
 4. Classify the content by domain, practice type, risk, maturity, and likely specialist agents.
-5. Choose the folder by domain: `database/`, `frontend/`, `backend/`, `testing/`, `security/`, `architecture/`, `devops/`, `data/`, `ai/`, or `general/`.
-6. Create one focused document per practice. Split unrelated practices into separate files.
+5. Choose the target skill folder by domain (e.g., `database/`, `frontend/`, `backend/`, `testing/`, `security/`, `architecture/`, `devops/`, `safety/`, `general/`, or a dedicated topic sub-skill like `ai/mcp-server/`).
+6. Place deep reference guides inside `<skill-folder>/references/` (one focused document per practice; split unrelated practices into separate files) and optional copy-pasteable code skeletons inside `<skill-folder>/examples/`.
 7. Add YAML frontmatter for discovery, filtering, and future relationship mapping.
 8. Use neutral examples and generic names.
 9. Add diagrams when they clarify architecture, data flow, lifecycle, schema relationships, or decision paths.
-10. Update an index only when the user asks for it or when the target folder already has an index pattern.
+10. Update the skill's `SKILL.md` (selective reading table + decision matrix) and the root `README.md` index. When creating a brand-new skill folder, also add a relative symlink in `.agents/skills/<skill-name>`.
 
 ## Taxonomy
 
@@ -141,7 +141,13 @@ Use likely consumer labels only, not promises that the repo contains these agent
 - `data`
 - `ai`
 
-## Document Shape
+### Progressive Disclosure: `SKILL.md` vs `references/`
+
+- **`SKILL.md`** stays compact and actionable: frontmatter (`name`, `description`), Core Principles, Selective Reading table (`symptom/question -> references/file.md`), Decision Matrix, and Review Checklist.
+- **`references/*.md`** holds the deep technical material (full 10-section structure below, Mermaid diagrams, code patterns, validation steps, anti-patterns).
+- **`examples/*`** holds optional executable or copy-pasteable skeletons referenced from `SKILL.md` and `references/`.
+
+## Document Shape (for `references/*.md`)
 
 Use this structure for new references unless the user provides a stronger local convention:
 

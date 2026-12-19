@@ -1,0 +1,23 @@
+{
+  "name": "Assistente",
+  "role": "Modo demonstração do template",
+  "bar": {
+    "label": "Pergunte ao assistente",
+    "hint": "Toque para abrir o chat",
+    "continue": "Continuar conversa"
+  },
+  "greeting": "Olá! Sou o {name}. Em que posso ajudar?",
+  "thinking": "Pensando",
+  "placeholder": "Escreva sua mensagem",
+  "send": "Enviar",
+  "minimize": "Minimizar",
+  "restart": "Nova conversa",
+  "error": "Não foi possível responder agora. Tente de novo em instantes.",
+  "note": "Respostas de demonstração. Conecte sua API para produção.",
+  "confirmReset": {
+    "title": "Começar de novo?",
+    "body": "A conversa desta aba será apagada.",
+    "cancel": "Cancelar",
+    "confirm": "Apagar e recomeçar"
+  }
+}

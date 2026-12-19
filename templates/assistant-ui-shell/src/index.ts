@@ -1,0 +1,8 @@
+export { AssistantProvider, useAssistant, useAssistantShellConfig } from './components/assistant-provider'
+export { AssistantBar } from './components/assistant-bar'
+export { AssistantChat } from './components/assistant-chat'
+export { AssistantAvatar } from './components/assistant-avatar'
+export { apiTransport, demoTransport } from './default-transport'
+export { defaultCopyPt } from './copy.pt'
+export { ASSISTANT_SHELL_CONFIG } from './config'
+export type { AssistantCopy, AssistantTransport, ChatMessage, Conversation } from './types'

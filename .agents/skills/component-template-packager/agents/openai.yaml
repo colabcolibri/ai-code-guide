@@ -1,0 +1,4 @@
+interface:
+  display_name: "Component Template Packager"
+  short_description: "Package UI shells into templates/ with README and fixtures"
+  default_prompt: "Use $component-template-packager to extract or create a reusable component template in templates/."
